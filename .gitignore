@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+.venv/
+Reliable_Programming_and_Unit_Testing_Lab.docx
+README.md
