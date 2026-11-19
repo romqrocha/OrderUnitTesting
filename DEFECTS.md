@@ -1,6 +1,9 @@
 # Fixed Codebase Errors
 See the 12 unit tests in `tests/test_real.py`
 
+## Git Workflow runs all of these tests on pushes and pull requests
+![alt text](image.png)
+
 ## Fixes in cart.py
 1. Users can add negative item quantities to their cart.
     - Fixed by returning `False` in case of `quantity <= 0`.
